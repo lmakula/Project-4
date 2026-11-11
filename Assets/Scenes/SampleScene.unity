@@ -270,6 +270,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a2ffed668a094693a3be4ce4c5a36ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CollideTrigger
+  nextScene: Backyard
 --- !u!1 &86364597 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -8049376649327151918, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
