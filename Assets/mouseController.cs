@@ -6,7 +6,7 @@ public class mouseController : MonoBehaviour
     private CharacterController controller;
     public float mouseSpeed = 50f;
     public float rotationSpeed = 100f;
-    public float jumpHeight = 1.5f;
+    public float jumpHeight = 100f;
     public float gravityValue = -9.81f;
 
     public Transform movementCamera;
@@ -42,7 +42,7 @@ public class mouseController : MonoBehaviour
     void Update()
     {
         Vector2 input = moveAction.action.ReadValue<Vector2>();
-        Debug.Log("Movement Input: " + input);
+        
 
         Vector3 forward = movementCamera.forward;
         Vector3 right = movementCamera.right;
@@ -77,6 +77,11 @@ public class mouseController : MonoBehaviour
         if((controller.collisionFlags & CollisionFlags.Above) != 0 && verticalSpeed > 0f) {
             verticalSpeed = 0f;
         }
+
+        if (jumpAction.action.WasPressedThisFrame())
+        {
+            Debug.Log("SPACE PRESSED!");
+         }
         
 
     }
