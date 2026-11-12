@@ -54,6 +54,7 @@ public class mouseController : MonoBehaviour
 
         Vector3 move = right * input.x + forward * input.y;
         move = Vector3.ClampMagnitude(move, 1f);
+        GetComponent<Animator>().SetBool("isWalking", move.magnitude > 0.1f);
 
         if (move != Vector3.zero) {
             Quaternion targetRotation = Quaternion.LookRotation(move);
@@ -65,8 +66,9 @@ public class mouseController : MonoBehaviour
             verticalSpeed = -0.5f;
         }
 
-        if(isGrounded && jumpAction.action.WasPressedThisFrame()) {
-            verticalSpeed = Mathf.Sqrt(jumpHeight * -2f * gravityValue);
+       if(isGrounded && jumpAction.action.WasPressedThisFrame()) {
+        verticalSpeed = Mathf.Sqrt(jumpHeight * -2f * gravityValue);
+        GetComponent<Animator>().SetTrigger("Jump");
         }
 
         verticalSpeed += gravityValue * Time.deltaTime;
@@ -82,7 +84,8 @@ public class mouseController : MonoBehaviour
         {
             Debug.Log("SPACE PRESSED!");
          }
-         GetComponent<Animator>().SetBool("isWalking", move.magnitude > 0.1f);
+       
+    
         
 
     }
