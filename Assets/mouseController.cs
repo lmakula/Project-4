@@ -82,6 +82,7 @@ public class mouseController : MonoBehaviour
         {
             Debug.Log("SPACE PRESSED!");
          }
+         GetComponent<Animator>().SetBool("isWalking", move.magnitude > 0.1f);
         
 
     }

@@ -540,8 +540,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCameraFollow
   target: {fileID: 1707009809}
-  offset: {x: 25, y: 25, z: -40}
-  lookAtOffset: {x: 0, y: 10, z: 0}
+  offset: {x: 0, y: 4, z: -6}
+  lookAtOffset: {x: 0, y: 2, z: 0}
 --- !u!1 &640283331 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9001879912915312652, guid: a475efb8d12704ffd827e42665ae35cf, type: 3}
