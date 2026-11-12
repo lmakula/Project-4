@@ -8,7 +8,6 @@ public class mouseController : MonoBehaviour
     public float rotationSpeed = 100f;
     public float jumpHeight = 100f;
     public float gravityValue = -9.81f;
-    public GameObject YouWinTextObject;
 
     public Transform movementCamera;
     public InputActionReference moveAction;
@@ -83,25 +82,8 @@ public class mouseController : MonoBehaviour
         {
             Debug.Log("SPACE PRESSED!");
          }
-
+         GetComponent<Animator>().SetBool("isWalking", move.magnitude > 0.1f);
+        
 
     }
-
-
-    private void OnTriggerEnter(Collider mouse)
-    {
-       
-       if (mouse.gameObject.CompareTag("Cake")) {
-        
-            YouWinTextObject.SetActive(true);
-            mouse.gameObject.SetActive(false);
-        
-       }
-
 }
-
-}
-       
-
-
-
