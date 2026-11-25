@@ -80,10 +80,7 @@ public class mouseController : MonoBehaviour
             verticalSpeed = 0f;
         }
 
-        
-       
-    
-        
-
     }
+    
+    
 }
