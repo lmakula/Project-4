@@ -683,7 +683,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::mouseController
   mouseSpeed: 50
   rotationSpeed: 300
-  jumpHeight: 60
+  jumpHeight: 70
   gravityValue: -150
   movementCamera: {fileID: 330585546}
   moveAction: {fileID: -8021367139054086223, guid: 81b44b5a67bdc4562a6b62ead459678e, type: 3}
