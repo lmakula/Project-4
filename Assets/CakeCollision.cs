@@ -9,7 +9,6 @@ public class CakeCollision : MonoBehaviour
         
         if (other.CompareTag("Player"))
         {
-           
             winText.SetActive(true);
             gameObject.SetActive(false);
         }
