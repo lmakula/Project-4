@@ -1,26 +1,31 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
 
 public class Snake : MonoBehaviour
 {
-   
-   public Transform Player;
-   private NavMeshAgent NavMeshAgent;
-   
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public Transform Player;
+    public GameObject LoseTextObject;   // drag your UI text here
+    private NavMeshAgent navMeshAgent;
+
     void Start()
     {
-      NavMeshAgent = GetComponent<NavMeshAgent>();  
+        navMeshAgent = GetComponent<NavMeshAgent>();
     }
 
-    // Update is called once per frame
     void Update()
     {
-     if (Player !=null)
-     {
-        NavMeshAgent.SetDestination(Player.position);
-     }   
+        if (Player != null)
+        {
+            navMeshAgent.SetDestination(Player.position);
+        }
+    }
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            Destroy(collision.gameObject);
+            
+        }
     }
 }
