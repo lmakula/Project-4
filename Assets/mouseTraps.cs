@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class mouseTraps : MonoBehaviour
 {
@@ -7,8 +8,8 @@ public class mouseTraps : MonoBehaviour
         
         if (other.CompareTag("Player"))
         {
-            
-            gameObject.SetActive(false);
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    
         }
     }
 }
