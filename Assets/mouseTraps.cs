@@ -4,6 +4,7 @@ public class MouseTrap : MonoBehaviour
 {
     public Transform respawnPoint;
     public GameTimer gameTimer;
+    public CheeseManager cheeseManager;
 
     public void RespawnPlayer()
     {
@@ -28,7 +29,10 @@ public class MouseTrap : MonoBehaviour
 
         gameTimer.ResetTimer();
 
-        Debug.Log("Player respawned!");
+        cheeseManager.RespawnCheeses();
+
+        
+
     }
 
     private void OnTriggerEnter(Collider other)

@@ -7,7 +7,7 @@ public class CollideTrigger : MonoBehaviour
 {
     public string nextScene;
    public static int score = 0;
-   public static int requiredScore = 3;
+   public static int requiredScore = 6;
    public TextMeshProUGUI holeText;
 
 

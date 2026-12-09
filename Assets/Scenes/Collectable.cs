@@ -8,7 +8,7 @@ public class ScoreCounter : MonoBehaviour
     {
         if (other.CompareTag("PickUp"))
         {
-            Destroy(other.gameObject);
+            other.gameObject.SetActive(false);
 
             score++;
 
