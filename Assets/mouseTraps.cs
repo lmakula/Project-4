@@ -1,15 +1,41 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
-public class mouseTraps : MonoBehaviour
+public class MouseTrap : MonoBehaviour
 {
-     private void OnTriggerEnter(Collider other)
+    public Transform respawnPoint;
+    public GameTimer gameTimer;
+
+    public void RespawnPlayer()
     {
-        
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+
+        if (player == null)
+            return;
+
+        CharacterController controller =
+            player.GetComponent<CharacterController>();
+
+        if (controller != null)
+            controller.enabled = false;
+
+        player.transform.position = respawnPoint.position;
+        player.transform.rotation = respawnPoint.rotation;
+
+        if (controller != null)
+            controller.enabled = true;
+
+        ScoreCounter.score = 0;
+
+        gameTimer.ResetTimer();
+
+        Debug.Log("Player respawned!");
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
         if (other.CompareTag("Player"))
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
-    
+            RespawnPlayer();
         }
     }
 }
