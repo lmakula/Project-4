@@ -28,6 +28,7 @@ public class ScoreCounter : MonoBehaviour
 
     private void OnGUI()
     {
+<<<<<<< HEAD
         if (style == null)
         {
             style = new GUIStyle();
@@ -38,4 +39,19 @@ public class ScoreCounter : MonoBehaviour
         GUI.Label(new Rect(10, 10, 400, 50), "Score: " + score, style);
     }
 
+=======
+        GUIStyle style = new GUIStyle();
+        style.fontSize = 75;
+        style.fontStyle = FontStyle.Bold;
+        style.alignment = TextAnchor.UpperLeft;
+        style.normal.textColor = Color.white;
+
+        GUI.Label(new Rect(10, 10, 400, 50), "Score: " + score, style);
+    }
+
+    public void resetScore() {
+        score = 0;
+        Debug.Log("Score reset");
+    }
+>>>>>>> df4e8215e570ee59387d1494a6010f63c25a5b2d
 }
