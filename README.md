@@ -1,1 +1,21 @@
-This game is about a mouse trying to find their friend's birthday cake. The mouse needs to go through different scenes to find the cake, with different obstacles in each scene. Since it’s a 3D world game, you need to find cheese to get to the next level. Also you need to do this under a time limit where if you don’t find the cake, you lost and the game will end and try again next time. With the pressure of unknown obstacles in the game, this will make the game harder to complete. If you think you can complete the game, try it for yourself.
+# Mouse Adventure
+
+## About 
+
+The mouse explores 3 different scenes where it needs to collect all of the cheeses while trying not to get caught by the enemies and getting through obstacles to get to the next scene.  
+
+## Controls
+
+Use WASD keys to look and walk around. Use the space bar to jump. 
+
+## Build
+
+Run this with Unity. 
+
+## What works so far
+
+I changed the perspective so that the player is now in the mouse's point of view. Now, in the second scene the mouse is being chased by a cat enemy and the scene resets if it is caught.
+
+## To do:
+
+Add mouse traps so there are obstacles in the different scenes. Continue adding more enemies and challenges. 
