@@ -3,7 +3,7 @@ using TMPro;
 
 public class GameTimer : MonoBehaviour
 {
-    public float startingTime = 60f;
+    public float startingTime = 120f;
     public float timeRemaining;
     public TMP_Text timerText;
     public MouseTrap mouseTrap;
@@ -28,7 +28,6 @@ public class GameTimer : MonoBehaviour
         timeRemaining = 0;
         isRunning = false;
 
-        Debug.Log("TIME IS UP!");
 
         FindFirstObjectByType<MouseTrap>().RespawnPlayer();
 }
