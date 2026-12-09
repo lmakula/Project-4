@@ -22,11 +22,19 @@ public class ScoreCounter : MonoBehaviour
         if (other.CompareTag("PickUp"))
         {
 <<<<<<< HEAD
+<<<<<<< HEAD
             Destroy(other.gameObject);
 =======
             other.gameObject.SetActive(false);
 
 >>>>>>> ae82d4f223cf00bf4e895f520b040fe8f7be1f3e
+=======
+            other.gameObject.SetActive(false);
+
+=======
+            Destroy(other.gameObject);
+>>>>>>> 8578e83d359da4f018f276d375c364e1ccca0739
+>>>>>>> f388c7129334696575f7a2dcc02b9feb95ce0794
             score++;
         }
     }

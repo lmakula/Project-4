@@ -273,6 +273,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &16851826
 GameObject:
   m_ObjectHideFlags: 0
@@ -608,6 +609,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &64826199
 GameObject:
   m_ObjectHideFlags: 0
@@ -1243,6 +1245,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &93073222 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -4931772985530285928, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
@@ -2219,6 +2222,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &354760536 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6507901977716847365, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
@@ -3141,6 +3145,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &448888877 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3088046189745661513, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
@@ -3348,6 +3353,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &475857259
 GameObject:
   m_ObjectHideFlags: 0
@@ -4910,6 +4916,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &592348518 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -3247000329649788975, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
@@ -5116,6 +5123,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &650243516 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -7395704305543789238, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
@@ -6128,6 +6136,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &868144851
 GameObject:
   m_ObjectHideFlags: 0
@@ -6964,6 +6973,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!65 &1040637500
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7189,6 +7199,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &1098925827
 GameObject:
   m_ObjectHideFlags: 0
@@ -7728,6 +7739,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1001 &1180027678
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7882,6 +7894,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &1182537575 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -7029948723529949830, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
@@ -8202,6 +8215,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &1248514846 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -3339654143436186496, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
@@ -8382,6 +8396,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &1271050305 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -6364638752866888315, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
@@ -8756,6 +8771,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &1317025084 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -7576519428177314506, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
@@ -9804,6 +9820,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &1552305110 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8482236496825355305, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
@@ -11114,6 +11131,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &1758460171
 GameObject:
   m_ObjectHideFlags: 0
@@ -11791,6 +11809,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &1876192893 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -3929985684544299683, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
@@ -11971,6 +11990,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &1904640938
 GameObject:
   m_ObjectHideFlags: 0
@@ -12431,6 +12451,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &1964161097
 GameObject:
   m_ObjectHideFlags: 0
@@ -12658,6 +12679,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &2005488539 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -8599159118994284558, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
@@ -12890,6 +12912,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1 &2041005028 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -3775786983285118816, guid: cb5db9b06a44a41c5822341b1a49ef8e, type: 3}
@@ -13574,6 +13597,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   respawnPoint: {fileID: 1098925828}
   gameTimer: {fileID: 16851830}
+  cheeseManager: {fileID: 424937226}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
