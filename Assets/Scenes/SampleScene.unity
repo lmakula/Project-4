@@ -2529,7 +2529,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::mouseController
   mouseSpeed: 50
   rotationSpeed: 300
-  jumpHeight: 100
+  jumpHeight: 75
   gravityValue: -150
   movementCamera: {fileID: 330585546}
   moveAction: {fileID: -8021367139054086223, guid: 81b44b5a67bdc4562a6b62ead459678e, type: 3}
@@ -2606,11 +2606,11 @@ MeshCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 0}
 --- !u!114 &372655482
@@ -7511,7 +7511,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelObjectiveManager
   levelTitle: 'The Mouse Escape! '
   story: "You've woken up in a kitchen! You're hungry, but the exit is blocked. \nCollect enough cheese to unlock the way out!"
-  objective: Collect 3 pieces of cheese and find the mouse hole.
+  objective: Collect 6 pieces of cheese and find the mouse hole.
   timerObject: {fileID: 16851826}
   gameTimer: {fileID: 16851830}
   requiredScore: 3
