@@ -1,31 +1,36 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class ScoreCounter : MonoBehaviour
 {
     public static int score = 0;
     static ScoreCounter instance;
-    GUIStyle style;
 
     private void Awake()
     {
         if (instance != null && instance != this)
         {
-            Destroy(gameObject);
-            return;
+            Destroy(instance.gameObject);
         }
         instance = this;
-        DontDestroyOnLoad(gameObject);
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    private void OnDestroy()
+    {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
+
+    private void OnSceneLoaded(Scene s, LoadSceneMode m)
+    {
+        score = 0;
     }
 
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("PickUp"))
         {
-
-            other.gameObject.SetActive(false);
-
             Destroy(other.gameObject);
-
             score++;
         }
     }
@@ -35,14 +40,7 @@ public class ScoreCounter : MonoBehaviour
         GUIStyle style = new GUIStyle();
         style.fontSize = 75;
         style.fontStyle = FontStyle.Bold;
-        style.alignment = TextAnchor.UpperLeft;
         style.normal.textColor = Color.white;
-
         GUI.Label(new Rect(10, 10, 400, 50), "Score: " + score, style);
-    }
-
-    public void resetScore() {
-        score = 0;
-        Debug.Log("Score reset");
     }
 }
