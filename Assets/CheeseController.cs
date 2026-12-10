@@ -14,6 +14,12 @@ public class CheeseManager : MonoBehaviour
         foreach (GameObject cheese in cheeses)
         {
             cheese.SetActive(true);
+
+              if (cheese != null)
+                cheese.SetActive(true);
         }
     }
+
+
+
 }
